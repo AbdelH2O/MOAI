@@ -59,6 +59,14 @@ export function Header() {
             </Link>
 
             <Link 
+              href="/resources" 
+              className={`text-gray-700 hover:text-moroccan-red transition-colors ${isActive('/resources') ? 'text-moroccan-red font-medium' : ''}`}
+              data-testid="nav-resources"
+            >
+              {t('nav.resources')}
+            </Link>
+
+            <Link 
               href="/contact" 
               className={`text-gray-700 hover:text-moroccan-red transition-colors ${isActive('/contact') ? 'text-moroccan-red font-medium' : ''}`}
               data-testid="nav-contact"
@@ -95,7 +103,7 @@ export function Header() {
               <Link href="/about" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.about')}</Link>
               <Link href="/competition" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.competition')}</Link>
               <Link href="/news" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.news')}</Link>
-
+              <Link href="/resources" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.resources')}</Link>
               <Link href="/contact" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.contact')}</Link>
             </div>
           </div>

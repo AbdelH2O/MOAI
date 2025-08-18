@@ -11,6 +11,7 @@ import Home from "@/pages/home";
 import About from "@/pages/about";
 import Competition from "@/pages/competition";
 import News from "@/pages/news";
+import Resources from "@/pages/resources";
 import Contact from "@/pages/contact";
 import Register from "@/pages/register";
 
@@ -21,6 +22,7 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/competition" component={Competition} />
       <Route path="/news" component={News} />
+      <Route path="/resources" component={Resources} />
       <Route path="/contact" component={Contact} />
       <Route path="/register" component={Register} />
       {/* Fallback to 404 */}

@@ -31,6 +31,11 @@ export const translations: Translations = {
     fr: 'Actualités'
   },
 
+  'nav.resources': {
+    en: 'Resources',
+    ar: 'المصادر',
+    fr: 'Ressources'
+  },
   'nav.contact': {
     en: 'Contact',
     ar: 'اتصل بنا',
