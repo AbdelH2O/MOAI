@@ -299,7 +299,7 @@ export default function Contact() {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600">
-                  Registration is available through our online form from March 1 - April 15, 2025. 
+                  Registration is available through our online form from March 1 - April 15, 2026. 
                   You'll need to provide academic information, programming experience, and motivation statement.
                 </p>
               </CardContent>

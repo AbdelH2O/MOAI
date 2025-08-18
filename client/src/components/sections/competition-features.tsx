@@ -50,7 +50,7 @@ export function CompetitionFeatures() {
 
         {/* Competition Timeline */}
         <div className="bg-white p-8 rounded-xl shadow-md" data-testid="competition-timeline">
-          <h4 className="text-2xl font-bold text-gray-900 mb-8 text-center">Competition Timeline 2025</h4>
+          <h4 className="text-2xl font-bold text-gray-900 mb-8 text-center">Competition Timeline 2026</h4>
           <div className="grid md:grid-cols-4 gap-6">
             <div className="text-center" data-testid="timeline-registration">
               <div className="w-12 h-12 bg-moroccan-red rounded-full flex items-center justify-center mx-auto mb-4">
@@ -78,7 +78,7 @@ export function CompetitionFeatures() {
                 <Globe className="text-white" />
               </div>
               <h5 className="font-bold text-gray-900 mb-2">International IOAI</h5>
-              <p className="text-sm text-gray-600">August 2025</p>
+              <p className="text-sm text-gray-600">August 2026</p>
             </div>
           </div>
         </div>

@@ -104,7 +104,7 @@ export default function Competition() {
                   </div>
                   <div className="flex items-center justify-between">
                     <span>International IOAI</span>
-                    <Badge className="bg-moroccan-green text-white">August 2025</Badge>
+                    <Badge className="bg-moroccan-green text-white">August 2026</Badge>
                   </div>
                 </div>
               </CardContent>

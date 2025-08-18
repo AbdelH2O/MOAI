@@ -143,7 +143,7 @@ export function Footer() {
 
         <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-gray-400">
-            © 2025 MOAI - Morocco Olympiad in Artificial Intelligence. All rights reserved.
+            © 2026 MOAI - Morocco Olympiad in Artificial Intelligence. All rights reserved.
           </p>
           <div className="flex space-x-4 text-sm text-gray-400 mt-4 md:mt-0">
             <a href="#" className="hover:text-white">Privacy Policy</a>

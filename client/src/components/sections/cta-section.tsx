@@ -40,7 +40,7 @@ export function CTASection() {
         </div>
         
         <p className="text-gray-200 mt-6" data-testid="cta-deadline">
-          Registration deadline: <strong>April 15, 2025</strong>
+          Registration deadline: <strong>April 15, 2026</strong>
         </p>
       </div>
     </section>

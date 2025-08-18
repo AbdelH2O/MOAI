@@ -1,7 +1,6 @@
 import { HeroSection } from "@/components/sections/hero-section";
 import { MissionSection } from "@/components/sections/mission-section";
 import { CompetitionFeatures } from "@/components/sections/competition-features";
-import { NewsSection } from "@/components/sections/news-section";
 import { CTASection } from "@/components/sections/cta-section";
 
 export default function Home() {
@@ -10,7 +9,6 @@ export default function Home() {
       <HeroSection />
       <MissionSection />
       <CompetitionFeatures />
-      <NewsSection />
       <CTASection />
     </div>
   );

@@ -40,8 +40,10 @@ const moroccanRegions = [
 const gradeOptions = [
   "1ère Année Baccalauréat",
   "2ème Année Baccalauréat", 
-  "Terminale",
-  "12th Grade",
+  "Tronc commun",
+  "3ème Année college",
+  "2ème Année college",
+  "1ère Année college",
   "Other"
 ];
 
@@ -90,7 +92,7 @@ export default function Register() {
     onSuccess: () => {
       toast({
         title: "Registration Successful!",
-        description: "Thank you for registering for MOAI 2025. We'll contact you with next steps.",
+        description: "Thank you for registering for MOAI 2026. We'll contact you with next steps.",
       });
       form.reset();
     },
@@ -113,14 +115,14 @@ export default function Register() {
       <section className="py-16 bg-gradient-to-br from-moroccan-red to-moroccan-green text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl lg:text-6xl font-bold mb-6" data-testid="register-hero-title">
-            Register for MOAI 2025
+            Register for MOAI 2026
           </h1>
           <p className="text-xl lg:text-2xl text-gray-200 mb-8 max-w-4xl mx-auto">
             Join Morocco's first AI Olympiad and represent your country on the international stage
           </p>
           <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-lg p-6 max-w-2xl mx-auto">
             <p className="text-lg font-medium mb-2">Registration Deadline</p>
-            <p className="text-3xl font-bold">April 15, 2025</p>
+            <p className="text-3xl font-bold">April 15, 2026</p>
           </div>
         </div>
       </section>
@@ -215,7 +217,7 @@ export default function Register() {
             <CardHeader>
               <CardTitle className="flex items-center text-2xl">
                 <UserPlus className="mr-3 text-moroccan-green" />
-                MOAI 2025 Registration Form
+                MOAI 2026 Registration Form
               </CardTitle>
             </CardHeader>
             <CardContent>
