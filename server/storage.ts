@@ -40,9 +40,9 @@ export class MemStorage implements IStorage {
     const sampleNews: News[] = [
       {
         id: randomUUID(),
-        title: "MOAI 2025 Registration Now Open",
-        titleAr: "التسجيل في المغرب أولمبياد الذكاء الاصطناعي 2025 مفتوح الآن",
-        titleFr: "Les inscriptions MOAI 2025 sont maintenant ouvertes",
+        title: "MOAI 2026 Registration Now Open",
+        titleAr: "التسجيل في المغرب أولمبياد الذكاء الاصطناعي 2026 مفتوح الآن",
+        titleFr: "Les inscriptions MOAI 2026 sont maintenant ouvertes",
         content: "Registration is now open for Morocco's first AI Olympiad. Students from across the Kingdom can now apply to participate in this historic competition.",
         contentAr: "التسجيل مفتوح الآن لأول أولمبياد للذكاء الاصطناعي في المغرب. يمكن للطلاب من جميع أنحاء المملكة التقدم للمشاركة في هذه المسابقة التاريخية.",
         contentFr: "Les inscriptions sont maintenant ouvertes pour la première Olympiade d'IA du Maroc. Les étudiants de tout le Royaume peuvent maintenant postuler pour participer à cette compétition historique.",
@@ -51,7 +51,7 @@ export class MemStorage implements IStorage {
         excerptFr: "Les inscriptions sont ouvertes pour la première Olympiade d'IA du Maroc.",
         imageUrl: "https://images.unsplash.com/photo-1555255707-c07966088b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         published: 1,
-        createdAt: new Date("2025-03-01"),
+        createdAt: new Date("2026-03-01"),
       },
       {
         id: randomUUID(),
@@ -66,22 +66,22 @@ export class MemStorage implements IStorage {
         excerptFr: "Partenariats stratégiques avec les universités marocaines de premier plan annoncés.",
         imageUrl: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         published: 1,
-        createdAt: new Date("2025-02-15"),
+        createdAt: new Date("2026-02-15"),
       },
       {
         id: randomUUID(),
-        title: "IOAI Accreditation Confirmed",
-        titleAr: "تأكيد اعتماد الأولمبياد الدولي للذكاء الاصطناعي",
-        titleFr: "Accréditation IOAI confirmée",
-        content: "The International Olympiad in Artificial Intelligence has officially accredited MOAI as Morocco's representative, marking a historic milestone for AI education in the Kingdom.",
-        contentAr: "اعتمدت الأولمبياد الدولي للذكاء الاصطناعي رسمياً المغرب أولمبياد الذكاء الاصطناعي كممثل للمغرب، مما يمثل معلماً تاريخياً لتعليم الذكاء الاصطناعي في المملكة.",
-        contentFr: "L'Olympiade Internationale en Intelligence Artificielle a officiellement accrédité MOAI comme représentant du Maroc, marquant une étape historique pour l'éducation en IA dans le Royaume.",
-        excerpt: "IOAI officially accredits MOAI as Morocco's representative.",
-        excerptAr: "الأولمبياد الدولي للذكاء الاصطناعي يعتمد رسمياً المغرب أولمبياد الذكاء الاصطناعي كممثل للمغرب.",
-        excerptFr: "L'IOAI accrédite officiellement MOAI comme représentant du Maroc.",
+        title: "AI Education Initiative Launched",
+        titleAr: "إطلاق مبادرة تعليم الذكاء الاصطناعي",
+        titleFr: "Initiative d'éducation en IA lancée",
+        content: "MOAI announces a comprehensive AI education initiative in partnership with the Ministry of Education, designed to prepare students across Morocco for the future of artificial intelligence.",
+        contentAr: "يعلن المغرب أولمبياد الذكاء الاصطناعي عن مبادرة شاملة لتعليم الذكاء الاصطناعي بالشراكة مع وزارة التربية الوطنية، مصممة لإعداد الطلاب في جميع أنحاء المغرب لمستقبل الذكاء الاصطناعي.",
+        contentFr: "MOAI annonce une initiative complète d'éducation en IA en partenariat avec le Ministère de l'Éducation, conçue pour préparer les étudiants à travers le Maroc pour l'avenir de l'intelligence artificielle.",
+        excerpt: "Comprehensive AI education initiative launched nationwide.",
+        excerptAr: "إطلاق مبادرة شاملة لتعليم الذكاء الاصطناعي على الصعيد الوطني.",
+        excerptFr: "Initiative complète d'éducation en IA lancée à l'échelle nationale.",
         imageUrl: "https://images.unsplash.com/photo-1518186233392-c232efbf2373?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         published: 1,
-        createdAt: new Date("2025-02-01"),
+        createdAt: new Date("2026-02-01"),
       },
     ];
 
@@ -94,7 +94,7 @@ export class MemStorage implements IStorage {
       { id: randomUUID(), name: "ENSIAS", type: "university", featured: 1, logoUrl: "", website: "http://ensias.um5.ac.ma/" },
       { id: randomUUID(), name: "INPT", type: "university", featured: 1, logoUrl: "", website: "https://www.inpt.ac.ma/" },
       { id: randomUUID(), name: "Ministry of Education", type: "government", featured: 1, logoUrl: "", website: "" },
-      { id: randomUUID(), name: "IOAI", type: "international", featured: 1, logoUrl: "", website: "https://ioai.ai/" },
+
     ];
 
     samplePartners.forEach(partner => this.partners.set(partner.id, partner));

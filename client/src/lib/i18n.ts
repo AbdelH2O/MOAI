@@ -30,11 +30,7 @@ export const translations: Translations = {
     ar: 'الأخبار',
     fr: 'Actualités'
   },
-  'nav.sponsors': {
-    en: 'Partners',
-    ar: 'الشركاء',
-    fr: 'Partenaires'
-  },
+
   'nav.contact': {
     en: 'Contact',
     ar: 'اتصل بنا',
@@ -80,24 +76,24 @@ export const translations: Translations = {
     fr: 'Notre Mission'
   },
   'about.mission_content': {
-    en: 'MOAI (Morocco Olympiad in Artificial Intelligence) is Morocco\'s official competition for pre-university students in Artificial Intelligence. We are recognized to select and train the national team representing Morocco in the International Olympiad in Artificial Intelligence (IOAI).',
-    ar: 'MOAI (المغرب الأولمبياد في الذكاء الاصطناعي) هي المسابقة الرسمية للمغرب لطلاب ما قبل الجامعة في الذكاء الاصطناعي. نحن معترف بنا لاختيار وتدريب الفريق الوطني الذي يمثل المغرب في الأولمبياد الدولي للذكاء الاصطناعي (IOAI).',
-    fr: 'MOAI (Morocco Olympiad in Artificial Intelligence) est la compétition officielle du Maroc pour les étudiants pré-universitaires en Intelligence Artificielle. Nous sommes reconnus pour sélectionner et former l\'équipe nationale représentant le Maroc à l\'Olympiade Internationale en Intelligence Artificielle (IOAI).'
+    en: 'MOAI (Morocco Olympiad in Artificial Intelligence) is Morocco\'s official competition for pre-university students in Artificial Intelligence. We aim to select and train talented students in AI, fostering innovation and excellence in artificial intelligence throughout the Kingdom.',
+    ar: 'MOAI (المغرب الأولمبياد في الذكاء الاصطناعي) هي المسابقة الرسمية للمغرب لطلاب ما قبل الجامعة في الذكاء الاصطناعي. نهدف إلى اختيار وتدريب الطلاب الموهوبين في الذكاء الاصطناعي، وتعزيز الابتكار والتميز في الذكاء الاصطناعي في جميع أنحاء المملكة.',
+    fr: 'MOAI (Morocco Olympiad in Artificial Intelligence) est la compétition officielle du Maroc pour les étudiants pré-universitaires en Intelligence Artificielle. Nous visons à sélectionner et former des étudiants talentueux en IA, favorisant l\'innovation et l\'excellence en intelligence artificielle dans tout le Royaume.'
   },
   'about.established': {
-    en: 'Established in 2025, MOAI is the first national Olympiad in Morocco focused entirely on AI. Our goal is to promote AI literacy, responsible innovation, and critical thinking through a national competition that is both challenging and accessible to motivated students across the Kingdom.',
-    ar: 'تأسست في عام 2025، MOAI هي أول أولمبياد وطني في المغرب يركز بالكامل على الذكاء الاصطناعي. هدفنا هو تعزيز محو الأمية في مجال الذكاء الاصطناعي والابتكار المسؤول والتفكير النقدي من خلال مسابقة وطنية تحدي ومتاحة للطلاب المتحفزين في جميع أنحاء المملكة.',
-    fr: 'Établie en 2025, MOAI est la première Olympiade nationale au Maroc entièrement axée sur l\'IA. Notre objectif est de promouvoir la littératie en IA, l\'innovation responsable et la pensée critique à travers une compétition nationale à la fois stimulante et accessible aux étudiants motivés à travers le Royaume.'
+    en: 'Established in 2026, MOAI is the first national Olympiad in Morocco focused entirely on AI. Our goal is to promote AI literacy, responsible innovation, and critical thinking through a national competition that is both challenging and accessible to motivated students across the Kingdom.',
+    ar: 'تأسست في عام 2026، MOAI هي أول أولمبياد وطني في المغرب يركز بالكامل على الذكاء الاصطناعي. هدفنا هو تعزيز محو الأمية في مجال الذكاء الاصطناعي والابتكار المسؤول والتفكير النقدي من خلال مسابقة وطنية تحدي ومتاحة للطلاب المتحفزين في جميع أنحاء المملكة.',
+    fr: 'Établie en 2026, MOAI est la première Olympiade nationale au Maroc entièrement axée sur l\'IA. Notre objectif est de promouvoir la littératie en IA, l\'innovation responsable et la pensée critique à travers une compétition nationale à la fois stimulante et accessible aux étudiants motivés à travers le Royaume.'
   },
-  'about.accredited_title': {
-    en: 'IOAI Accredited',
-    ar: 'معتمد من IOAI',
-    fr: 'Accrédité IOAI'
+  'about.official_title': {
+    en: 'Officially Recognized',
+    ar: 'معترف بها رسمياً',
+    fr: 'Officiellement Reconnue'
   },
-  'about.accredited_content': {
-    en: 'MOAI has been officially accredited by IOAI as Morocco\'s representative. The Olympiad is registered under the Ministry of National Education and hosted at leading Moroccan universities.',
-    ar: 'تم اعتماد MOAI رسمياً من قبل IOAI كممثل للمغرب. الأولمبياد مسجل تحت وزارة التربية الوطنية ومستضاف في الجامعات المغربية الرائدة.',
-    fr: 'MOAI a été officiellement accrédité par IOAI comme représentant du Maroc. L\'Olympiade est enregistrée sous le Ministère de l\'Éducation Nationale et hébergée dans les principales universités marocaines.'
+  'about.official_content': {
+    en: 'MOAI is registered under the Ministry of National Education and hosted at leading Moroccan universities. The competition follows international standards and best practices in AI education.',
+    ar: 'MOAI مسجلة تحت وزارة التربية الوطنية ومستضافة في الجامعات المغربية الرائدة. المسابقة تتبع المعايير الدولية وأفضل الممارسات في تعليم الذكاء الاصطناعي.',
+    fr: 'MOAI est enregistrée sous le Ministère de l\'Éducation Nationale et hébergée dans les principales universités marocaines. La compétition suit les normes internationales et les meilleures pratiques en éducation IA.'
   },
 
   // Footer

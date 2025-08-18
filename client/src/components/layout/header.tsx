@@ -57,13 +57,7 @@ export function Header() {
             >
               {t('nav.news')}
             </Link>
-            <Link 
-              href="/sponsors" 
-              className={`text-gray-700 hover:text-moroccan-red transition-colors ${isActive('/sponsors') ? 'text-moroccan-red font-medium' : ''}`}
-              data-testid="nav-sponsors"
-            >
-              {t('nav.sponsors')}
-            </Link>
+
             <Link 
               href="/contact" 
               className={`text-gray-700 hover:text-moroccan-red transition-colors ${isActive('/contact') ? 'text-moroccan-red font-medium' : ''}`}
@@ -101,7 +95,7 @@ export function Header() {
               <Link href="/about" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.about')}</Link>
               <Link href="/competition" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.competition')}</Link>
               <Link href="/news" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.news')}</Link>
-              <Link href="/sponsors" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.sponsors')}</Link>
+
               <Link href="/contact" className="text-gray-700 hover:text-moroccan-red py-2">{t('nav.contact')}</Link>
             </div>
           </div>

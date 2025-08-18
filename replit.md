@@ -1,6 +1,6 @@
 # Overview
 
-This is a full-stack web application for the Morocco AI Olympiad (MOAI), a national competition designed to identify and nurture AI talent among Moroccan students. The platform serves as both an informational website and registration system for the competition, featuring multi-language support (English, Arabic, French) and comprehensive content management capabilities.
+This is a full-stack web application for the Morocco AI Olympiad (MOAI), a national competition designed to identify and nurture AI talent among Moroccan students. The platform serves as both an informational website and registration system for the 2026 competition, featuring multi-language support (English, Arabic, French) and comprehensive content management capabilities. Updated for 2026 timeline with IOAI accreditation references removed.
 
 # User Preferences
 

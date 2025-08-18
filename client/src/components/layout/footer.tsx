@@ -45,11 +45,7 @@ export function Footer() {
                   {t('nav.news')}
                 </Link>
               </li>
-              <li>
-                <Link href="/sponsors" className="hover:text-white transition-colors" data-testid="footer-sponsors">
-                  {t('nav.sponsors')}
-                </Link>
-              </li>
+
               <li>
                 <Link href="/contact" className="hover:text-white transition-colors" data-testid="footer-contact">
                   {t('nav.contact')}

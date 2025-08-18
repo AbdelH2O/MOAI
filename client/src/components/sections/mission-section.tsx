@@ -39,12 +39,12 @@ export function MissionSection() {
             />
             
             <div className="bg-gray-50 p-6 rounded-xl border-l-4 border-moroccan-red">
-              <h5 className="font-bold text-lg text-gray-900 mb-2" data-testid="accredited-title">
+              <h5 className="font-bold text-lg text-gray-900 mb-2" data-testid="official-title">
                 <Medal className="inline mr-2 text-moroccan-gold" />
-                {t('about.accredited_title')}
+                {t('about.official_title')}
               </h5>
-              <p className="text-gray-700" data-testid="accredited-content">
-                {t('about.accredited_content')}
+              <p className="text-gray-700" data-testid="official-content">
+                {t('about.official_content')}
               </p>
             </div>
           </div>
